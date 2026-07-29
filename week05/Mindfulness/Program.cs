@@ -9,7 +9,7 @@
  * 
  * 2. Persistent Activity Log:
  *    - The program now keeps a log of how many times each activity has been performed during the session.
- *    - This log is displayed in the main menu, giving the user feedback on their mindfulness practice.
+ *    - This log is displayed in the main menu, giving the user the feedback on their mindfulness practice.
  *    - This encourages users to try different activities and track their engagement.
  * 
  * 3. No duplicate prompts/questions in Reflection and Listing activities:
